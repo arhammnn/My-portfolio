@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | arhammn</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- CSS Kustom -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold m-0" href="#">
+                My Portfolio | ARHAM
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <a class="nav-link fw-semibold" href="#about">About</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-section text-center">
+        <div class="container">
+            <h1 class="hero-title">My Projects</h1>
+            <p class="hero-subtitle">These are some of the projects I have worked on</p>
+        </div>
+    </header>
+
+    <!-- Projects Section -->
+    <main id="projects" class="container py-5">
+        <div class="text-center mb-5">
+            <h2 class="section-title">Top Projects</h2>
+            <p class="text-muted">Here are some of my focused research areas and recent developments.</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 position-relative">
+                    <img src="images/react.png" class="card-img-top" alt="React Portfolio">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">
+                            <a href="https://portfolio-arhammn.netlify.app/#project" target="_blank" rel="noopener noreferrer" class="text-decoration-none text-dark stretched-link">
+                                React Portfolio
+                            </a>
+                        </h5>
+                        <p class="card-text text-muted">Built using React to ensure maximum interactivity and a responsive user experience. I leveraged Netlify as the deployment infrastructure, and the website runs incredibly fast.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-4">
+                <div class="card h-100 position-relative">
+                    <img src="images/weddingweb.png" class="card-img-top" alt="Wedding Website">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">
+                            <a href="https://arhammnn.github.io/weddingweb.github.io/#project" target="_blank" rel="noopener noreferrer" class="text-decoration-none text-dark stretched-link">
+                                Wedding Website
+                            </a>
+                        </h5>
+                        <p class="card-text text-muted">This website is built using HTML and neatly styled using the Bootstrap 5 CSS framework to create a beautiful and adaptive interface across various screen sizes.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-4">
+                <div class="card h-100 position-relative">
+                    <img src="images/face.png" class="card-img-top" alt="Sign Language AI">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">
+                            <p href="#" target="_blank" class="text-decoration-none text-dark stretched-link">
+                                Real-Time Sign Language Recognition
+                            </p>
+                        </h5>
+                        <p class="card-text text-muted">Sometimes I also like to make something useful using AI. This application utilizes Computer Vision to track the hand skeleton and artificial neural networks (AI) to recognize movement patterns dynamically, so that it can translate sign language into words accurately and in real-time.</p>
+                    </div>
+                </div>
+            </div>  
+        </div>
+    </main>
+
+<!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h3 class="fw-bold mb-5 text-center">About</h3>
+            
+            <!-- Menggunakan Grid Bootstrap (Row & Col) -->
+            <div class="row align-items-center justify-content-center">
+                
+                <!-- Kolom Kiri untuk Teks -->
+                <!-- Menambahkan pe-md-4 dan pe-lg-5 di sini untuk memberi jarak di kanan teks -->
+                <div class="col-lg-7 col-md-8 mb-4 mb-md-0 pe-md-4 pe-lg-5">
+                    <p class="text-muted" style="text-align: justify;">
+                        Let me introduce myself. I'm Arham, a graduate of Informatics Engineering from the Muslim University of Indonesia. I'm currently pursuing my master's degree at Hasanuddin University in the same major. My goal is to dedicate myself to education, particularly in the technology field, and to improve my competency in this field.
+                    </p>
+                    <p class="text-muted" style="text-align: justify;">
+                        I have experience teaching private tutors, introducing them to the basics of programming using Code.org, Scratch, and Roblox Studio. I also teach high school students how to create dynamic websites using HTML, CSS, and a little JavaScript. Through this learning, I help them understand programming logic, such as command sequences, conditions, and loops. This aims to train their logical and systematic thinking skills and enhance their creativity in creating simple animation and game projects.
+                    </p>
+                </div>
+
+                <!-- Kolom Kanan untuk Foto -->
+                <div class="col-lg-2 col-md-4 text-center">
+                    <img src="images/fotoku.jpeg" alt="Foto Arham" class="img-fluid rounded shadow" style="max-width: 100%; height: auto;">
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="py-4 text-center">
+        <div class="container">
+            <small>&copy; 2026 MUH. ARHAM | Designed with <span class="text-danger">&hearts;</span> using Bootstrap</small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

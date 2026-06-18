@@ -1,0 +1,92 @@
+/* --- PENGATURAN UMUM --- */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px; 
+}
+
+body {
+    background-color: #f4f5f6; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* --- CUSTOM NAVBAR --- */
+.custom-navbar {
+    background-color: #000000 !important; 
+    padding: 12px 0;
+    min-height: 60px;
+}
+
+.custom-navbar .navbar-brand {
+    font-size: 1.25rem;
+    color: #ffffff !important; 
+}
+
+.custom-navbar .nav-link {
+    color: #ffffff !important; 
+    transition: opacity 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover {
+    opacity: 0.7; 
+}
+
+.nav-btn-outline {
+    border: 1px solid #1e3a68 !important;
+    border-radius: 2px;
+}
+
+/* --- HERO SECTION --- */
+.hero-section {
+    background-color: #e23636; 
+    color: #ffffff;
+    padding: 5rem 1rem;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+/* --- PROJECTS SECTION --- */
+.section-title {
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+.card {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.card-img-top {
+    height: 240px;
+    object-fit: cover;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+/* --- ABOUT & FOOTER --- */
+.about-section {
+    padding: 4rem 1rem;
+    background-color: #f4f5f6;
+}
+
+footer {
+    background-color: #2b2b2b;
+    color: #aaaaaa;
+}
